@@ -23,7 +23,7 @@ email: your-email@example.com
 description: >- # this means to ignore newlines until "baseurl:"
   Data analysis bot looking for patterns which occur prior to a price breakthrough.
 baseurl: "/bullnotify" # the subpath of your site, e.g. /blog
-url: "https://USERNAME.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://bullnotify.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: jekyllrb
 github_username:  jekyll
 
