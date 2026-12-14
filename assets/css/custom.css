@@ -2,26 +2,22 @@ header h1:before {
     content: none !important;
 }
 
-.discord-button {
-    display: inline-flex;
+.btn-discord {
+    background: #5865F2 !important;
+    background-image: none !important;
+    color: #ffffff !important;
+    border-color: #5865F2 !important;
+    display: inline-flex !important;
     align-items: center;
-    gap: 10px;
-    padding: 10px 18px;
-    background: #5865F2;
-    color: #ffffff !important;
-    border-radius: 6px;
-    text-decoration: none !important;
-    font-weight: bold;
-    font-size: 14px;
-    transition: background 0.2s ease;
+    gap: 9px;
 }
 
-.discord-button:hover {
-    background: #4752C4;
-    color: #ffffff !important;
+.btn-discord:hover {
+    background: #4752C4 !important;
+    border-color: #4752C4 !important;
 }
 
-.discord-button svg {
+.btn-discord svg {
     width: 22px;
     height: 22px;
     fill: currentColor;
