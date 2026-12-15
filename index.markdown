@@ -7,17 +7,17 @@ layout: default
 
 ## How it works
 
-BullNotify looks for coins which are likely to increase in value.
-
-## Risk
-
-BullNotify is designed specifically to help traders minimize risk by staying on top of the overarching trend of the crypto market. We process a wide range of data related to crypto - all of that being translated into a continous signal. The bot is commited to helping our users protect their capital, and have taken great care to teach our bots to avoid pump and dumps and to assess the risk of the current market and coins within the market.
-
+BullNotify is a data-analysis bot looking for patterns which occur prior to a price breakrhrogh. looks for coins which are likely to increase in value.
 There's a whole stack of criteria and data review beyond what's easily available. I spent a long time analyzing them to find patterns that occur prior to an uptrend.
+We process a wide range of data related to crypto - all of that being translated into a continous signal.
 
 It's looking for the data equivalent of good news. Staggered new interest eating away at sell walls over time, similar to what occurs if  apromising tweet is sent out, reputable news source, influencer or insider trading breaks out.
 
 The above leads to a trend of buys which ideally keeps flowing in after you've jumped on. The more bullish the market the better of course, because then people ride trends for longer.
+
+## Risk
+
+BullNotify is designed specifically to help traders minimize risk by staying on top of the overarching trend of the crypto market. The bot is commited to helping our users protect their capital, and have taken great care to teach our bots to avoid pump and dumps and to assess the risk of the current market and coins within the market.
 
 ## About me
 
